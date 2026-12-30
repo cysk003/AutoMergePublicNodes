@@ -9,8 +9,7 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: firefox
-  encryption: none
-  name: 🇪🇪EE_1|1.7MB/s
+  name: 🇪🇪EE_1|1.4MB/s
   network: xhttp
   port: 443
   server: brba.onlinevsegda.com
@@ -33,4 +32,3 @@ proxies:
     uplink-data-placement: header
     uplink-http-method: GET
     x-padding-bytes: 100-1000
-  xudp: true

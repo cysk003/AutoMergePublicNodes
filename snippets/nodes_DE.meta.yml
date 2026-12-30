@@ -9,23 +9,8 @@ proxies:
   sni: 31.76.27.151
   tls: false
   type: hysteria2
-- alpn:
-  - h3
-  client-fingerprint: chrome
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
-  network: ws
-  port: 443
-  server: 104.21.46.87
-  servername: lunex.zonexbest.xyz
-  tls: true
-  type: vless
-  uuid: 1bcc3093-5dc5-45a1-becc-4bf133cb1267
-  ws-opts:
-    headers:
-      Host: lunex.zonexbest.xyz
-    path: /Lunex
 - client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
   network: ws
   port: 443
   server: 45.135.235.1
@@ -41,27 +26,13 @@ proxies:
   - h2
   - http/1.1
   client-fingerprint: chrome
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
   port: 443
   server: g-input-1.kryvento.ir
   servername: g-output-1.kryvento.ir
   tls: true
   type: vless
   uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
-  port: 443
-  server: 91.98.98.152
-  tls: false
-  type: vless
-  uuid: e3861ee2-1512-496c-bd5f-c49ca2608776
-- name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  port: 443
-  server: leviko-de2771.shopingggg.ir
-  tls: false
-  type: vless
-  uuid: 7105fc6b-928b-4526-936b-1ee8eb154796
-  ws-opts:
-    path: /Cpanel/Api/Logs/key=m2tf7i63ju60i14jva3f8c2eofa3481j2ai7gpwxx3dihnqrvli1xyrqx181g4u8
 - cipher: chacha20-ietf-poly1305
   name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
   password: YxcLKKJQXxQYojaF
@@ -84,21 +55,24 @@ proxies:
   name: 🇩🇪[www.v2nodes.com] ss-DE-1626...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 95.177.109.35
-  type: ss
-- cipher: aes-256-gcm
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1626... #1'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
   server: 82.153.62.54
   type: ss
-- cipher: chacha20-ietf-poly1305
-  name: '🇳🇱 荷兰 | NLD #6'
-  password: gAw6IR1oWX52SIqv3kQJPl3pOWcBI-Z20F3YpXYsADo
-  port: 443
-  server: a-3f5364904830.cuivert.ir
-  type: ss
+- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
+  http-opts:
+    headers:
+      Host:
+      - tgju.org
+    method: GET
+    path:
+    - /api/v1/stream
+  name: '🇩🇪 德国 | DEU #14'
+  network: http
+  port: 80
+  server: grs2.camellora1.ir
+  tls: false
+  type: vless
   udp: true
+  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - name: US_speednode_0170
   port: 443
   server: 172.64.69.89
@@ -106,9 +80,31 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: US_speednode_0179
-  port: 443
-  server: 172.64.68.89
+- name: DK_speednode_0011
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0009
+  port: 9002
+  server: 158.173.154.2
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0013
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: DK_speednode_0014
+  password: None
+  port: 9002
+  server: 158.173.154.4
   skip-cert-verify: true
   tls: true
   type: http
@@ -206,22 +202,6 @@ proxies:
   xhttp-opts:
     mode: packet-up
     path: /connect
-- encryption: mlkem768x25519plus.native.0rtt.pm7ViVtIHt3CBajw2BBghBgNIHHC8F8AWxKSOVD0eUM
-  http-opts:
-    headers:
-      Host:
-      - tgju.org
-    method: GET
-    path:
-    - /api/v1/stream
-  name: '🇩🇪 德国 | DEU #14'
-  network: http
-  port: 80
-  server: grs2.camellora1.ir
-  tls: false
-  type: vless
-  udp: true
-  uuid: f45a9021-3ce4-419b-9c43-c1f1703ee168
 - cipher: 2022-blake3-chacha20-poly1305
   name: '🇩🇪 德国 | DEU #15'
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
